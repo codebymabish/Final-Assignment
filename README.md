@@ -58,5 +58,5 @@ yarn start
 Check out the project live on Vercel: 
 ## Live Demo
 
-[Final Assignment - Version 1](https://final-assignment-smoky.vercel.app/)
+[Final Assignment](https://final-assignment-smoky.vercel.app/)
 
