@@ -53,3 +53,12 @@ npm start
 # or
 yarn start
 
+## Live Demo
+
+Check out the project live on Vercel: 
+## Live Demo
+
+Here are the live versions of this project deployed on Vercel:
+
+[Final Assignment - Version 1](https://final-assignment-smoky.vercel.app/)
+
